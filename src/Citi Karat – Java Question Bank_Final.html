@@ -1,0 +1,1707 @@
+<!DOCTYPE html>
+<!-- saved from url=(0168)file:///C:/Users/harpreetgsingh/AppData/Local/Temp/26ad83e6-0d83-46e2-865f-c928a8fb158d_Java_Karat_Question_Bank.html%20(002).zip.58d/Java_Karat_Question_Bank.html#long -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Citi Karat – Java Question Bank</title>
+<style>
+  :root{
+    --citi-blue:#003b70;
+    --citi-red:#d9261c;
+    --accent:#0a6ebd;
+    --bg:#f4f6f9;
+    --card:#ffffff;
+    --code-bg:#1e1e2e;
+    --code-fg:#e6e6e6;
+    --border:#d9e0e8;
+  }
+  *{box-sizing:border-box;}
+  body{
+    font-family:"Segoe UI",Arial,Helvetica,sans-serif;
+    margin:0;background:var(--bg);color:#1c2733;line-height:1.55;
+  }
+  header{
+    background:linear-gradient(120deg,var(--citi-blue),var(--accent));
+    color:#fff;padding:34px 26px 26px;box-shadow:0 2px 10px rgba(0,0,0,.15);
+  }
+  header h1{margin:0;font-size:28px;letter-spacing:.3px;}
+  header p{margin:8px 0 0;opacity:.92;font-size:15px;}
+  .wrap{max-width:1000px;margin:0 auto;padding:26px 18px 70px;}
+  nav.toc{
+    background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:16px 22px;margin:22px 0 30px;box-shadow:0 1px 4px rgba(0,0,0,.05);
+  }
+  nav.toc h2{margin:0 0 10px;font-size:16px;color:var(--citi-blue);}
+  nav.toc a{color:var(--accent);text-decoration:none;font-weight:600;font-size:14px;}
+  nav.toc a:hover{text-decoration:underline;}
+  nav.toc li{margin:5px 0;}
+  h2.section{
+    color:var(--citi-blue);border-bottom:3px solid var(--citi-red);
+    padding-bottom:8px;margin:44px 0 18px;font-size:23px;
+  }
+  h3.subsec{color:#12324f;margin:30px 0 12px;font-size:18px;border-left:4px solid var(--accent);padding-left:10px;}
+  .rules{background:#fff8f8;border:1px solid #f3cfcf;border-left:5px solid var(--citi-red);
+    border-radius:10px;padding:14px 22px;}
+  .rules li{margin:9px 0;}
+  .pattern{background:#eef6ff;border:1px solid #c7e0f7;border-left:5px solid var(--accent);
+    border-radius:10px;padding:8px 22px;}
+  .pattern table{width:100%;border-collapse:collapse;margin:6px 0;}
+  .pattern td{padding:8px 10px;border-bottom:1px solid #d5e6f6;vertical-align:top;}
+  .pattern td:first-child{font-weight:700;color:var(--citi-blue);white-space:nowrap;width:230px;}
+  .q{
+    background:var(--card);border:1px solid var(--border);border-radius:12px;
+    padding:16px 20px;margin:16px 0;box-shadow:0 1px 4px rgba(0,0,0,.05);
+  }
+  .q .qhead{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;}
+  .qid{background:var(--citi-blue);color:#fff;font-weight:700;font-size:12px;
+    padding:3px 9px;border-radius:20px;white-space:nowrap;}
+  .tag{font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;white-space:nowrap;}
+  .tag.real{background:#e5f4ea;color:#1c7a3e;border:1px solid #b9e2c7;}
+  .tag.practice{background:#fdf0e3;color:#b56a10;border:1px solid #f3d6ab;}
+  .cat{font-size:11px;font-weight:600;padding:3px 9px;border-radius:20px;white-space:nowrap;
+    background:#eef1f5;color:#556;border:1px solid #dde3ea;}
+  .q p.qtext{margin:8px 0;font-weight:600;font-size:15.5px;color:#16222e;}
+  pre{
+    background:var(--code-bg);color:var(--code-fg);border-radius:8px;
+    padding:13px 15px;overflow-x:auto;font-family:"Consolas","Courier New",monospace;
+    font-size:13.5px;line-height:1.5;margin:10px 0;
+  }
+  code.inline{background:#eef1f5;padding:1px 6px;border-radius:4px;
+    font-family:Consolas,monospace;font-size:13px;color:#b5195b;}
+  details{margin-top:10px;border-top:1px dashed var(--border);padding-top:8px;}
+  summary{
+    cursor:pointer;font-weight:700;color:var(--accent);font-size:14px;
+    list-style:none;display:inline-flex;align-items:center;gap:7px;user-select:none;
+    padding:6px 12px;background:#eef6ff;border:1px solid #c7e0f7;border-radius:8px;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::before{content:"\25B6";font-size:11px;transition:transform .2s;}
+  details[open] summary::before{transform:rotate(90deg);}
+  summary:hover{background:#dcecfb;}
+  details.run{margin-top:10px;border-top:none;padding-top:2px;}
+  details.run>summary{background:#e5f4ea;border:1px solid #b9e2c7;color:#1c7a3e;}
+  details.run>summary:hover{background:#d4ecdd;}
+  details.run .runcap{font-size:12px;color:#5a6b7b;margin:8px 0 2px;}
+  details.run .runcap code{color:#1c7a3e;background:#e9f6ee;}
+  .answer{padding:6px 4px 2px;font-size:14.5px;}
+  .answer .out{background:#0f2a1a;color:#8ef0a8;border-left:4px solid #2fb463;}
+  .answer strong{color:var(--citi-blue);}
+  .why{background:#f7f9fb;border-left:4px solid var(--accent);padding:8px 14px;
+    border-radius:6px;margin:8px 0;}
+  footer{text-align:center;color:#7a8896;font-size:13px;padding:26px;}
+  .legend{font-size:13px;color:#5a6b7b;margin:4px 0 0;}
+  .legend span{margin-right:16px;}
+</style>
+</head>
+<body>
+<header>
+  <h1>Citi – Karat Assessment | Java Question Bank</h1>
+  <p>Interview preparation guide • Rapid&nbsp;Fire (concepts + debugging snippets) + Long Coding questions • Click <em>“Show Answer”</em> under any question to reveal the solution.</p>
+</header>
+
+<div class="wrap">
+
+  <p class="legend">
+    <span><span class="tag real">REAL</span> &nbsp;Actual question pulled from real Karat rounds (from your material)</span>
+    <span><span class="tag practice">PRACTICE</span> &nbsp;Extra practice question added for coverage</span>
+  </p>
+
+  <nav class="toc">
+    <h2>Contents</h2>
+    <ul>
+      <li><a href="file:///C:/Users/harpreetgsingh/AppData/Local/Temp/26ad83e6-0d83-46e2-865f-c928a8fb158d_Java_Karat_Question_Bank.html%20(002).zip.58d/Java_Karat_Question_Bank.html#rules">1. Karat Rules (avoid the integrity flag)</a></li>
+      <li><a href="file:///C:/Users/harpreetgsingh/AppData/Local/Temp/26ad83e6-0d83-46e2-865f-c928a8fb158d_Java_Karat_Question_Bank.html%20(002).zip.58d/Java_Karat_Question_Bank.html#pattern">2. Pattern of the Karat Test</a></li>
+      <li><a href="file:///C:/Users/harpreetgsingh/AppData/Local/Temp/26ad83e6-0d83-46e2-865f-c928a8fb158d_Java_Karat_Question_Bank.html%20(002).zip.58d/Java_Karat_Question_Bank.html#rapid">3. Rapid Fire Questions (concepts + debugging snippets – answers hidden)</a></li>
+      <li><a href="file:///C:/Users/harpreetgsingh/AppData/Local/Temp/26ad83e6-0d83-46e2-865f-c928a8fb158d_Java_Karat_Question_Bank.html%20(002).zip.58d/Java_Karat_Question_Bank.html#long">4. Long Coding Questions &amp; Sub-parts (answers hidden)</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============ SECTION 1 : RULES ============ -->
+  <h2 class="section" id="rules">1. Karat Rules – Avoid the Integrity Flag</h2>
+  <div class="rules">
+    <p>Karat sometimes returns a result with an <strong>integrity flag</strong>. Citi managers do <strong>not</strong> consider flagged results, so we must avoid triggering one. Please follow the rules below carefully:</p>
+    <ol>
+      <li><strong>Keep video on</strong> all the time.</li>
+      <li><strong>Be prepared to share screens with interviewers</strong> – don’t have any other tab open in your browser and close any other applications on your laptop.</li>
+      <li><strong>Look at the screen when answering any questions.</strong> Don’t look up/down or right/left while thinking, as they may feel you are reading from somewhere.</li>
+      <li><strong>As most of us maintain multiple screens, for this interview please don’t have multiple screens.</strong> At the max, keep one monitor. You will have to share screens with the interviewer.</li>
+      <li><strong>Maintain engagement and talk through the solution with the interviewer.</strong> Don’t be very quiet.</li>
+      <li><strong>Do not enable any AI assistants during this interview.</strong></li>
+      <li><strong>Please find a quiet place for this interview</strong> – no noise or disturbance.</li>
+    </ol>
+  </div>
+
+  <!-- ============ SECTION 2 : PATTERN ============ -->
+  <h2 class="section" id="pattern">2. Pattern of the Karat Test</h2>
+  <div class="pattern">
+    <table>
+      <tbody><tr><td>Introduction</td><td>1–2 minutes – “Tell me about yourself.”</td></tr>
+      <tr><td>Rapid Fire</td><td>5–6 questions • ~2 min/question • approx. 10 minutes total. For Java this covers both <strong>spoken concept questions</strong> and short <strong>debugging / predict-the-output snippets</strong> (~2 min each). <em>Note: the source doc split these into “rapid fire” and “debugging snippets” – here they are combined into one Rapid Fire section, as requested.</em></td></tr>
+      <tr><td>Long Coding Question</td><td>1 problem with 2–3 sub-parts • 40–45 minutes (all test cases should pass; approach &amp; step-marking count).</td></tr>
+    </tbody></table>
+    <p style="font-size:13.5px;color:#33506b;"><strong>Golden rule for debugging snippets:</strong> the test cases are correct – fix the <em>production</em> code, not the tests. Answer each snippet in three beats: <strong>Compiles? → Output / exact exception → Mechanism.</strong> Use precise vocabulary (“reference identity”, “Integer cache”, “effectively final”, “structural modification”) – it reads as senior.</p>
+  </div>
+
+  <!-- ============ SECTION 3 : RAPID FIRE ============ -->
+  <h2 class="section" id="rapid">3. Rapid Fire Questions</h2>
+  <p>All questions are visible below. Click <strong>“Show Answer”</strong> under a question to reveal the answer. This section combines <strong>spoken concept questions</strong> and <strong>debugging / predict-the-output snippets</strong>. Where the concept maps to a demo in the companion <code class="inline">KaratPhase1.java</code>, the question now shows a <strong>“Show code snippet”</strong> toggle – a complete single-file program you can save and run with <code class="inline">java File.java</code> – sitting above its <strong>“Show Answer”</strong> button.</p>
+
+  <h3 class="subsec">3A. Core Concept Questions (spoken)</h3>
+
+  <!-- RF1 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-1</span><span class="tag real">REAL</span><span class="cat">Collections</span></div>
+    <p class="qtext">HashMap vs TreeMap vs ArrayList vs LinkedList – differences and when to use each?</p>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>MapOrdering.java</code> • run <code>java MapOrdering.java</code> • from <code>KaratPhase1.java</code> (rank1)</div>
+<pre>import java.util.*;
+
+public class MapOrdering {
+    public static void main(String[] args) {
+        Map&lt;String, Integer&gt; hash = new HashMap&lt;&gt;();
+        hash.put("banana", 1); hash.put("apple", 2); hash.put("cherry", 3);
+        System.out.println("HashMap       " + hash);
+
+        Map&lt;String, Integer&gt; tree = new TreeMap&lt;&gt;(hash);
+        System.out.println("TreeMap       " + tree);
+
+        Map&lt;String, Integer&gt; linked = new LinkedHashMap&lt;&gt;();
+        linked.put("banana", 1); linked.put("apple", 2); linked.put("cherry", 3);
+        System.out.println("LinkedHashMap " + linked);
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">HashMap       {banana=1, apple=2, cherry=3}
+TreeMap       {apple=2, banana=1, cherry=3}
+LinkedHashMap {banana=1, apple=2, cherry=3}</pre>
+      <ul>
+        <li><strong>ArrayList</strong> – resizable <code class="inline">Object[]</code>. <code class="inline">get(i)</code> O(1); <code class="inline">add</code> amortized O(1) (O(n) on resize).</li>
+        <li><strong>LinkedList</strong> – doubly-linked list. <code class="inline">get(i)</code> O(n); add at head/tail O(1). Usually slower than ArrayList (cache misses).</li>
+        <li><strong>HashMap</strong> – array of buckets; treeified when a bucket &gt; 8 entries (Java 8+). <code class="inline">put/get</code> O(1) avg. Iteration order is NOT insertion order. Load factor 0.75.</li>
+        <li><strong>TreeMap</strong> – red-black tree. <code class="inline">put/get</code> O(log n). Keys iterated in sorted order; needs Comparable/Comparator.</li>
+      </ul>
+      <div class="why"><strong>Follow-up:</strong> “Why load factor 0.75?” – a space/collision trade-off. Need insertion order? → <code class="inline">LinkedHashMap</code>.</div>
+    </div></details>
+  </div>
+
+  <!-- RF2 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-2</span><span class="tag real">REAL</span><span class="cat">Core Java</span></div>
+    <p class="qtext"><code class="inline">==</code> vs <code class="inline">.equals()</code> – include the Integer cache and String pool.</p>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>IdentityVsEquals.java</code> • run <code>java IdentityVsEquals.java</code> • from <code>KaratPhase1.java</code> (rank2)</div>
+<pre>public class IdentityVsEquals {
+    public static void main(String[] args) {
+        Integer a = 127, b = 127;
+        Integer c = 128, d = 128;
+        System.out.println("127 == 127 : " + (a == b));
+        System.out.println("128 == 128 : " + (c == d));
+        System.out.println("128 equals : " + c.equals(d));
+
+        String s1 = "hello";
+        String s2 = "hello";
+        String s3 = new String("hello");
+        System.out.println("literal == literal : " + (s1 == s2));
+        System.out.println("literal == new     : " + (s1 == s3));
+        System.out.println("equals             : " + s1.equals(s3));
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">127 == 127 : true
+128 == 128 : false
+128 equals : true
+literal == literal : true
+literal == new     : false
+equals             : true</pre>
+      <div class="why"><strong><code class="inline">==</code></strong> compares reference identity (or value for primitives). <strong><code class="inline">.equals()</code></strong> compares content when overridden (defaults to <code class="inline">==</code> if not).</div>
+      <ul>
+        <li>String literals are interned → <code class="inline">"hello" == "hello"</code> is <code class="inline">true</code>; <code class="inline">new String("hello") == "hello"</code> is <code class="inline">false</code>.</li>
+        <li><strong>Integer cache</strong> covers −128..127: <code class="inline">Integer.valueOf(127)==Integer.valueOf(127)</code> → true, but <code class="inline">128==128</code> (boxed) → false.</li>
+      </ul>
+      <strong>Rule:</strong> always use <code class="inline">.equals()</code> for object content; <code class="inline">==</code> on wrappers is a trap.
+    </div></details>
+  </div>
+
+  <!-- RF3 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-3</span><span class="tag real">REAL</span><span class="cat">Core Java</span></div>
+    <p class="qtext">The <code class="inline">hashCode()</code> / <code class="inline">equals()</code> contract – why must you override both together?</p>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>HashCodeContract.java</code> • run <code>java HashCodeContract.java</code> • from <code>KaratPhase1.java</code> (rank3)</div>
+<pre>import java.util.*;
+
+public class HashCodeContract {
+    // overrides equals only
+    static final class KeyBroken {
+        final int id; KeyBroken(int id) { this.id = id; }
+        @Override public boolean equals(Object o) {
+            return o instanceof KeyBroken k &amp;&amp; k.id == id;
+        }
+    }
+    // overrides equals AND hashCode
+    static final class KeyFixed {
+        final int id; KeyFixed(int id) { this.id = id; }
+        @Override public boolean equals(Object o) {
+            return o instanceof KeyFixed k &amp;&amp; k.id == id;
+        }
+        @Override public int hashCode() { return Objects.hash(id); }
+    }
+    public static void main(String[] args) {
+        Map&lt;KeyBroken, Integer&gt; broken = new HashMap&lt;&gt;();
+        broken.put(new KeyBroken(1), 100);
+        System.out.println("broken.get -&gt; " + broken.get(new KeyBroken(1)));
+
+        Map&lt;KeyFixed, Integer&gt; fixed = new HashMap&lt;&gt;();
+        fixed.put(new KeyFixed(1), 100);
+        System.out.println("fixed.get  -&gt; " + fixed.get(new KeyFixed(1)));
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">broken.get -&gt; null
+fixed.get  -&gt; 100</pre>
+      <div class="why"><strong>Contract:</strong> if <code class="inline">a.equals(b)</code> then <code class="inline">a.hashCode()==b.hashCode()</code>; equal hashes do <em>not</em> imply equality (collisions are legal); hashCode must be consistent; equals must be reflexive, symmetric, transitive, consistent, and <code class="inline">a.equals(null)==false</code>.</div>
+      <strong>Why it matters:</strong> <code class="inline">HashMap</code> uses <code class="inline">hashCode()</code> to pick the bucket, then <code class="inline">equals()</code> within it. Override equals but not hashCode → a new equal key lands in a different bucket → <code class="inline">map.get()</code> returns <code class="inline">null</code>. Fix: <code class="inline">return Objects.hash(id);</code> (records give this for free).
+    </div></details>
+  </div>
+
+  <!-- RF4 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-4</span><span class="tag real">REAL</span><span class="cat">Exceptions</span></div>
+    <p class="qtext">Checked vs unchecked exceptions – and the advantages/disadvantages of checked exceptions.</p>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>CheckedVsUnchecked.java</code> • run <code>java CheckedVsUnchecked.java</code> • from <code>KaratPhase1.java</code> (rank4)</div>
+<pre>public class CheckedVsUnchecked {
+    public static void main(String[] args) {
+        // parsing a bad number
+        try {
+            int w = Integer.parseInt("not-a-number");
+            System.out.println(w);
+        } catch (NumberFormatException e) {
+            System.out.println("caught: " + e.getClass().getSimpleName());
+        }
+
+        // Thread.sleep declares InterruptedException
+        try {
+            Thread.sleep(1);
+        } catch (InterruptedException e) {
+            System.out.println("caught: " + e.getClass().getSimpleName());
+        }
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">caught: NumberFormatException</pre>
+      <div class="why" style="margin-top:6px;">The second <code class="inline">try</code> never throws – <code class="inline">Thread.sleep(1)</code> completes normally – but it must still be caught or declared, because <code class="inline">InterruptedException</code> is <strong>checked</strong>.</div>
+      <div class="why">Anything extending <code class="inline">RuntimeException</code> or <code class="inline">Error</code> is <strong>unchecked</strong>; everything else extending <code class="inline">Exception</code> is <strong>checked</strong> (compiler forces handle-or-declare).</div>
+      <strong>Advantages:</strong> compile-time safety; self-documenting method signatures.<br>
+      <strong>Disadvantages:</strong> boilerplate (many try-catch), “exception swallowing”, friction in lambdas, and adding a checked exception to an API is a breaking change.
+      <div class="why" style="margin-top:8px;"><strong>Throwable hierarchy:</strong></div>
+      <pre>Throwable
+ |-- Error                  &lt;- unchecked (serious: OutOfMemoryError, StackOverflowError)
+ +-- Exception
+      |-- RuntimeException  &lt;- unchecked (bugs: NPE, ClassCast, IllegalArgument, ...)
+      |                          +-- NumberFormatException
+      +-- (everything else) &lt;- CHECKED (IOException, SQLException, InterruptedException, ...)</pre>
+    </div></details>
+  </div>
+
+  <!-- RF5 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-5</span><span class="tag real">REAL</span><span class="cat">Core Java</span></div>
+    <p class="qtext">Immutability – String vs StringBuilder. What’s the classic trap?</p>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>Immutability.java</code> • run <code>java Immutability.java</code> • from <code>KaratPhase1.java</code> (rank5)</div>
+<pre>public class Immutability {
+    public static void main(String[] args) {
+        String company = "citi bank";
+        company.toUpperCase();
+        System.out.println("after toUpperCase: " + company);
+        company = company.toUpperCase();
+        System.out.println("reassigned:        " + company);
+
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i &lt; 5; i++) sb.append(i);
+        System.out.println("StringBuilder:     " + sb);
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">after toUpperCase: citi bank
+reassigned:        CITI BANK
+StringBuilder:     01234</pre>
+      <div class="why"><strong>String is immutable</strong> – every “mutation” (<code class="inline">toUpperCase</code>, <code class="inline">replace</code>, <code class="inline">trim</code>) returns a NEW String. <strong>StringBuilder</strong> is a mutable buffer.</div>
+<pre>String company = "citi bank";
+company.toUpperCase();            // return value discarded!
+System.out.println(company);      // still "citi bank"
+// FIX: company = company.toUpperCase();</pre>
+      Immutability enables thread-safety, HashMap keys, and the intern pool. Use StringBuilder for concat loops.
+    </div></details>
+  </div>
+
+  <!-- RF6 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-6</span><span class="tag real">REAL</span><span class="cat">Concurrency</span></div>
+    <p class="qtext"><code class="inline">synchronized</code> vs <code class="inline">volatile</code> vs <code class="inline">ExecutorService</code> – and how do you make code thread-safe?</p>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>RaceCondition.java</code> • run <code>java RaceCondition.java</code> • from <code>KaratPhase1.java</code> (rank6)</div>
+<pre>import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.CountDownLatch;
+
+public class RaceCondition {
+    static int raceCounter = 0;
+    static final AtomicInteger safeCounter = new AtomicInteger();
+
+    public static void main(String[] args) throws InterruptedException {
+        final int threads = 8, iters = 1_000_000, expected = threads * iters;
+
+        CountDownLatch startGate = new CountDownLatch(1);
+        CountDownLatch doneGate  = new CountDownLatch(threads);
+        for (int i = 0; i &lt; threads; i++) {
+            new Thread(() -&gt; {
+                try { startGate.await(); } catch (InterruptedException ignored) {}
+                for (int k = 0; k &lt; iters; k++) {
+                    raceCounter++;
+                    safeCounter.incrementAndGet();
+                }
+                doneGate.countDown();
+            }).start();
+        }
+        startGate.countDown();
+        doneGate.await();
+
+        System.out.println("expected : " + expected);
+        System.out.println("racy     : " + raceCounter);
+        System.out.println("atomic   : " + safeCounter.get());
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">expected : 8000000
+racy     : 6842315   (varies each run; typically &lt; 8000000)
+atomic   : 8000000</pre>
+      <ul>
+        <li><strong>synchronized</strong> – atomicity + visibility (locks a monitor).</li>
+        <li><strong>volatile</strong> – visibility ONLY; does NOT make <code class="inline">x++</code> atomic. Good for a <code class="inline">boolean stopFlag</code>.</li>
+        <li><strong>AtomicInteger / AtomicReference</strong> – atomicity + visibility, lock-free CAS. Preferred for hot counters.</li>
+        <li><strong>ExecutorService</strong> – thread pool (<code class="inline">newFixedThreadPool</code>, etc.), preferred over raw <code class="inline">new Thread()</code>. Java 21+: virtual threads.</li>
+      </ul>
+      <div class="why"><strong>Pitfalls:</strong> race condition (non-atomic compound op), deadlock (acquire locks in a consistent order), starvation (fair lock), livelock.</div>
+    </div></details>
+  </div>
+
+  <!-- RF7 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-7</span><span class="tag real">REAL</span><span class="cat">Streams</span></div>
+    <p class="qtext">Streams: <code class="inline">map</code> vs <code class="inline">flatMap</code>, plus <code class="inline">Optional</code> usage.</p>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>StreamsOptional.java</code> • run <code>java StreamsOptional.java</code> • from <code>KaratPhase1.java</code> (rank7)</div>
+<pre>import java.util.*;
+import java.util.stream.*;
+
+public class StreamsOptional {
+    static String expensiveDefault() {
+        System.out.println("  (expensiveDefault ran)");
+        return "default";
+    }
+    public static void main(String[] args) {
+        List&lt;List&lt;Integer&gt;&gt; nested = List.of(List.of(1, 2), List.of(3, 4));
+        System.out.println("flatMap -&gt; " + nested.stream().flatMap(List::stream).toList());
+
+        Optional&lt;String&gt; present = Optional.of("value");
+        String r1 = present.orElse(expensiveDefault());
+        System.out.println("orElse    -&gt; " + r1);
+        String r2 = present.orElseGet(() -&gt; expensiveDefault());
+        System.out.println("orElseGet -&gt; " + r2);
+
+        try {
+            Map&lt;Character, String&gt; m = Stream.of("apple", "banana", "avocado")
+                .collect(Collectors.toMap(s -&gt; s.charAt(0), s -&gt; s));
+            System.out.println(m);
+        } catch (IllegalStateException e) {
+            System.out.println("toMap threw: " + e.getClass().getSimpleName());
+        }
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">flatMap -&gt; [1, 2, 3, 4]
+  (expensiveDefault ran)
+orElse    -&gt; value
+orElseGet -&gt; value
+toMap threw: IllegalStateException</pre>
+      <div class="why"><code class="inline">map(fn)</code> transforms 1→1. <code class="inline">flatMap(fn)</code> transforms 1→many and flattens. <code class="inline">Optional&lt;T&gt;</code> is a “maybe a T” container.</div>
+<pre>List&lt;Integer&gt; flat = lists.stream().flatMap(List::stream).toList();
+String name = repo.findById(id).map(User::getName).orElse("Anonymous");</pre>
+      <strong>Traps:</strong> avoid side effects in streams (prefer <code class="inline">collect</code> over <code class="inline">forEach(list::add)</code>); use Optional for <em>return types</em> only; <code class="inline">.get()</code> without a presence check throws <code class="inline">NoSuchElementException</code>; avoid <code class="inline">parallelStream</code> for small collections or shared mutable state.
+    </div></details>
+  </div>
+
+  <!-- RF8 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-8</span><span class="tag real">REAL</span><span class="cat">Core Java</span></div>
+    <p class="qtext">The four uses of <code class="inline">final</code>. Does <code class="inline">final</code> make an object immutable?</p>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>FinalReference.java</code> • run <code>java FinalReference.java</code> • from <code>KaratPhase1.java</code> (rank8)</div>
+<pre>import java.util.*;
+
+public class FinalReference {
+    public static void main(String[] args) {
+        final List&lt;String&gt; list = new ArrayList&lt;&gt;();
+        list.add("x"); list.add("y");
+        System.out.println("mutated final list: " + list);
+        // list = new ArrayList&lt;&gt;();   // reassigning a final reference
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">mutated final list: [x, y]</pre>
+      <ul>
+        <li>final <strong>variable/field</strong> → assign once.</li>
+        <li>final <strong>method</strong> → cannot be overridden.</li>
+        <li>final <strong>class</strong> → cannot be subclassed (e.g. String).</li>
+        <li>final <strong>parameter/local</strong> → effectively final for lambda capture.</li>
+      </ul>
+      <div class="why"><strong>No</strong> – <code class="inline">final List&lt;String&gt; l = new ArrayList&lt;&gt;()</code> still allows <code class="inline">l.add(...)</code>. <strong>final locks the reference, not the referent.</strong></div>
+    </div></details>
+  </div>
+
+  <!-- RF9 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-9</span><span class="tag real">REAL</span><span class="cat">Core Java</span></div>
+    <p class="qtext">What is “effectively final” and why is it useful? (Note: this is about effectively final, NOT the <code class="inline">final</code> keyword.)</p>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>EffectivelyFinal.java</code> • run <code>java EffectivelyFinal.java</code> • from <code>KaratPhase1.java</code> (rank9)</div>
+<pre>import java.util.stream.*;
+import java.util.concurrent.atomic.AtomicInteger;
+
+public class EffectivelyFinal {
+    public static void main(String[] args) {
+        int base = 100;
+        System.out.println(Stream.of(1, 2, 3).map(x -&gt; x + base).toList());
+
+        // int factor = 1;
+        // Stream.of(1,2,3).forEach(x -&gt; factor *= 2);   // reassigns a captured local
+        AtomicInteger factor = new AtomicInteger(1);
+        Stream.of(1, 2, 3).forEach(x -&gt; factor.updateAndGet(f -&gt; f * 2));
+        System.out.println("factor after 3 doublings: " + factor.get());
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">[101, 102, 103]
+factor after 3 doublings: 8</pre>
+      <div class="why">A local is <strong>effectively final</strong> if its value is never reassigned after initialization, even without the <code class="inline">final</code> keyword. Introduced in Java 8.</div>
+      Lambdas &amp; anonymous classes capture locals <strong>by value</strong>, so the compiler requires them to be final/effectively-final – this prevents concurrency issues and keeps the captured value predictable. <strong>Mutating</strong> a captured object is fine; <strong>reassigning</strong> the captured local is a compile error.
+    </div></details>
+  </div>
+
+  <!-- RF10 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-10</span><span class="tag real">REAL</span><span class="cat">Generics</span></div>
+    <p class="qtext">Upper- vs lower-bounded wildcards: <code class="inline">? extends Animal</code> vs <code class="inline">? super Animal</code> (PECS).</p>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>Pecs.java</code> • run <code>java Pecs.java</code> • from <code>KaratPhase1.java</code> (rank14)</div>
+<pre>import java.util.*;
+
+public class Pecs {
+    public static void main(String[] args) {
+        List&lt;? extends Number&gt; producer = List.of(1, 2, 3);
+        Number n = producer.get(0);
+        System.out.println("producer.get(0) = " + n);
+        // producer.add(4);              // add to List&lt;? extends Number&gt;
+
+        List&lt;? super Integer&gt; consumer = new ArrayList&lt;Number&gt;();
+        consumer.add(42); consumer.add(7);
+        System.out.println("consumer after adds = " + consumer);
+        Object o = consumer.get(0);
+        System.out.println("consumer.get(0) as Object = " + o);
+        // Integer i = consumer.get(0);  // read an Integer from List&lt;? super Integer&gt;
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">producer.get(0) = 1
+consumer after adds = [42, 7]
+consumer.get(0) as Object = 42</pre>
+      <div class="why"><strong>PECS – Producer Extends, Consumer Super.</strong></div>
+      <ul>
+        <li><code class="inline">List&lt;? extends T&gt;</code> – a producer; safe to <strong>READ</strong> a T; cannot add (except null).</li>
+        <li><code class="inline">List&lt;? super T&gt;</code> – a consumer; safe to <strong>WRITE</strong> a T; reads come back as Object.</li>
+      </ul>
+      Example: <code class="inline">Collections.copy(List&lt;? super T&gt; dest, List&lt;? extends T&gt; src)</code>.
+    </div></details>
+  </div>
+
+  <!-- RF11 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-11</span><span class="tag real">REAL</span><span class="cat">Core Java</span></div>
+    <p class="qtext">Should the keys in a Map be mutable? Why / why not?</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why">Keys should be <strong>immutable</strong>. A HashMap uses the key’s <code class="inline">hashCode()</code> to choose the bucket. If a mutable key changes state after insertion, its hashCode may change, so a later lookup searches the wrong bucket and won’t find the entry – a subtle, hard-to-find bug.</div>
+    </div></details>
+  </div>
+
+  <!-- RF12 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-12</span><span class="tag real">REAL</span><span class="cat">Core Java</span></div>
+    <p class="qtext">Shallow vs deep copy – and why do we use deep copy?</p>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>ShallowVsDeep.java</code> • run <code>java ShallowVsDeep.java</code> • from <code>KaratPhase1.java</code> (rank15)</div>
+<pre>import java.util.*;
+
+public class ShallowVsDeep {
+    public static void main(String[] args) {
+        List&lt;int[]&gt; original = new ArrayList&lt;&gt;();
+        original.add(new int[]{1, 2, 3});
+
+        List&lt;int[]&gt; shallow = new ArrayList&lt;&gt;(original);
+        shallow.get(0)[0] = 99;
+        System.out.println("shallow edit -&gt; original[0][0] = " + original.get(0)[0]);
+
+        List&lt;int[]&gt; deep = new ArrayList&lt;&gt;();
+        for (int[] arr : original) deep.add(arr.clone());
+        deep.get(0)[1] = 55;
+        System.out.println("deep edit    -&gt; original[0][1] = " + original.get(0)[1]);
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">shallow edit -&gt; original[0][0] = 99
+deep edit    -&gt; original[0][1] = 2</pre>
+      <div class="why"><strong>Shallow</strong> copies the outer object but shares references to inner objects (<code class="inline">new ArrayList&lt;&gt;(other)</code>, <code class="inline">Arrays.copyOf</code>, default <code class="inline">clone()</code>) – mutating an inner still affects both. <strong>Deep</strong> copies the entire object graph recursively (copy constructor cloning children, or serialization round-trip), so the copies are fully independent.</div>
+      Records give shallow semantics; deep copy needs explicit copying of mutable components.
+    </div></details>
+  </div>
+
+  <!-- RF13 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-13</span><span class="tag real">REAL</span><span class="cat">Core Java / JVM</span></div>
+    <p class="qtext">Explain the heap generations – how does an object move from one generation to another?</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>Generational hypothesis:</strong> most objects die young, so the heap is split into <strong>Young</strong> (Eden + 2 Survivor spaces) and <strong>Old</strong> generations.</div>
+      New objects are allocated in <strong>Eden</strong>. A <strong>minor GC</strong> (frequent, fast) moves survivors between Survivor spaces and ages them; objects surviving enough cycles are <strong>promoted</strong> to the Old generation, collected by slower <strong>major/full GC</strong>. Modern collectors (G1 default since Java 9, ZGC) are largely concurrent. Also mention Metaspace &amp; code cache.
+    </div></details>
+  </div>
+
+  <!-- RF14 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-14</span><span class="tag real">REAL</span><span class="cat">Core Java</span></div>
+    <p class="qtext">Difference between <code class="inline">Comparable</code> and <code class="inline">Comparator</code>.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>Comparable</strong> (<code class="inline">compareTo</code>) – the class’s <em>natural</em> ordering, implemented on the class itself, single ordering. <strong>Comparator</strong> (<code class="inline">compare</code>) – an external, custom ordering; you can define many.</div>
+<pre>list.sort(Comparator.comparingInt(Person::getAge)
+    .thenComparing(Person::getName));</pre>
+    </div></details>
+  </div>
+
+  <!-- RF15 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-15</span><span class="tag real">REAL</span><span class="cat">Core Java</span></div>
+    <p class="qtext">What is a Functional Interface, what are the rules, and why doesn’t a default method break it?</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why">A <strong>functional interface</strong> has exactly <strong>one abstract method</strong> (SAM), so it can be a lambda target. Annotate with <code class="inline">@FunctionalInterface</code>.</div>
+      It may still have any number of <strong>default</strong> and <strong>static</strong> methods – those have bodies, so they don’t count as abstract and don’t break the “single abstract method” rule. Examples: <code class="inline">Runnable</code>, <code class="inline">Callable</code>, <code class="inline">Comparator</code>, <code class="inline">Function</code>.
+    </div></details>
+  </div>
+
+  <!-- RF16 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-16</span><span class="tag real">REAL</span><span class="cat">Concurrency</span></div>
+    <p class="qtext"><code class="inline">Runnable</code> vs <code class="inline">Callable</code> – and threads vs processes.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>Runnable</strong>: <code class="inline">run()</code> returns void, cannot throw checked exceptions. <strong>Callable&lt;V&gt;</strong>: <code class="inline">call()</code> returns a value and can throw checked exceptions; submit to an ExecutorService and get a <code class="inline">Future&lt;V&gt;</code>.</div>
+      <strong>Process</strong> – OS-level isolation, own address space, expensive, IPC. <strong>Thread</strong> – lightweight, shares memory with siblings, cheap, communicates via shared memory + synchronization.
+    </div></details>
+  </div>
+
+  <!-- RF17 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-17</span><span class="tag real">REAL</span><span class="cat">Collections / Concurrency</span></div>
+    <p class="qtext">HashMap vs ConcurrentHashMap – does ConcurrentHashMap allow null keys/values? Why?</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>HashMap</strong> is not thread-safe and allows one null key + null values. <strong>ConcurrentHashMap</strong> is thread-safe (lock-striping / CAS on bins) and <strong>forbids null keys and null values</strong>.</div>
+      Why? In a concurrent map a <code class="inline">null</code> from <code class="inline">get()</code> is ambiguous – it can’t distinguish “absent” from “present but null” without a race, so nulls are banned outright.
+    </div></details>
+  </div>
+
+  <!-- RF18 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-18</span><span class="tag real">REAL</span><span class="cat">Design Pattern</span></div>
+    <p class="qtext">A Singleton class is still returning multiple objects. What could be the reasons?</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <ul>
+        <li><strong>Race condition</strong> in lazy init without synchronization – two threads both see <code class="inline">instance == null</code>.</li>
+        <li><strong>Double-checked locking without <code class="inline">volatile</code></strong> – instruction reordering exposes a half-built instance.</li>
+        <li><strong>Reflection</strong> calling a private constructor; <strong>serialization</strong> without <code class="inline">readResolve()</code>; multiple <strong>class loaders</strong>; or cloning.</li>
+      </ul>
+      <div class="why"><strong>Robust fix:</strong> an <code class="inline">enum</code> singleton, or a static holder idiom, or <code class="inline">private static volatile</code> with DCL.</div>
+    </div></details>
+  </div>
+
+  <!-- RF19 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-19</span><span class="tag real">REAL</span><span class="cat">Collections</span></div>
+    <p class="qtext">A map’s <code class="inline">get()</code> sometimes returns null – no concurrency issue, the key exists, the value isn’t null, the map wasn’t cleared. Why?</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why">The key’s <code class="inline">equals()</code>/<code class="inline">hashCode()</code> is broken or the key is <strong>mutable and was mutated after insertion</strong>. Its hashCode now points to a different bucket, so the lookup misses even though the entry is still there.</div>
+      Fixes: override <code class="inline">equals</code> AND <code class="inline">hashCode</code> consistently (both from the same fields), and use immutable keys.
+    </div></details>
+  </div>
+
+  <!-- RF20 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-20</span><span class="tag real">REAL</span><span class="cat">Exceptions</span></div>
+    <p class="qtext">How do you throw a custom exception when a specific condition is met?</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>class InsufficientFundsException extends RuntimeException {
+    public InsufficientFundsException(String msg) { super(msg); }
+}
+
+if (amount &gt; balance) {
+    throw new InsufficientFundsException("Balance too low: " + balance);
+}</pre>
+      <div class="why">Extend <code class="inline">RuntimeException</code> for an <strong>unchecked</strong> custom exception (no <code class="inline">throws</code> needed), or <code class="inline">Exception</code> for a <strong>checked</strong> one the caller must handle. Always pass a clear message (and optionally a cause).</div>
+    </div></details>
+  </div>
+
+  <!-- RF21 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-21</span><span class="tag real">REAL</span><span class="cat">Spring</span></div>
+    <p class="qtext">What is Dependency Injection and how does it reduce complexity in software?</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>DI</strong> means a class receives its collaborators from the outside (constructor/setter/field) instead of creating them itself – inversion of control.</div>
+      Benefits: <strong>loose coupling</strong> (depend on interfaces), far easier <strong>unit testing</strong> (inject mocks), centralized wiring, and swappable implementations. In Spring the container manages bean lifecycles; use <code class="inline">@Qualifier</code> to disambiguate when multiple beans share a type.
+    </div></details>
+  </div>
+
+  <!-- RF22 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-22</span><span class="tag real">REAL</span><span class="cat">Try-with-resources</span></div>
+    <p class="qtext">Try-with-resources vs try/finally – what’s the advantage?</p>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>TryWithResources.java</code> • run <code>java TryWithResources.java</code> • from <code>KaratPhase1.java</code> (rank13)</div>
+<pre>public class TryWithResources {
+    static final class Res implements AutoCloseable {
+        final String name;
+        Res(String n) { name = n; System.out.println("  open  " + n); }
+        void use()   { System.out.println("  use   " + name); }
+        @Override public void close() { System.out.println("  close " + name); }
+    }
+    public static void main(String[] args) {
+        try (Res a = new Res("A"); Res b = new Res("B")) {
+            a.use(); b.use();
+        }
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">  open  A
+  open  B
+  use   A
+  use   B
+  close B
+  close A</pre>
+      <div class="why">Any <code class="inline">AutoCloseable</code> in the <code class="inline">try(...)</code> header is closed automatically in reverse order, even on exception. The compiler generates the <code class="inline">finally { close(); }</code> for you.</div>
+      If both the body AND <code class="inline">close()</code> throw, the close() exception is added as a <strong>suppressed</strong> exception on the original (via <code class="inline">getSuppressed()</code>) – manual try/finally typically <em>loses</em> the original. Multi-resource: <code class="inline">try (X x=...; Y y=...)</code> closes right-to-left.
+    </div></details>
+  </div>
+
+  <!-- RF23 : practice concept -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-23</span><span class="tag practice">PRACTICE</span><span class="cat">Design (banking)</span></div>
+    <p class="qtext">CAP theorem for a banking application – which two do you pick?</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>CAP:</strong> Consistency, Availability, Partition tolerance – under a network partition you can keep only two.</div>
+      For a core banking <strong>ledger</strong>, favor <strong>CP</strong> (consistency + partition tolerance): a brief read failure is safer than showing a stale balance that has since been debited. For non-critical features (recommendations, activity feed), <strong>AP</strong> is acceptable.
+    </div></details>
+  </div>
+
+  <!-- RF24 : practice concept -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-24</span><span class="tag practice">PRACTICE</span><span class="cat">Databases</span></div>
+    <p class="qtext">What is a database index – purpose and trade-off?</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>Purpose:</strong> speed up reads by pre-building a sorted structure (usually a B-tree) over columns. <strong>Trade-off:</strong> faster reads but <strong>slower writes</strong> (index maintained on every insert/update/delete) and extra disk.</div>
+      Add on high-cardinality columns in WHERE/JOIN/ORDER BY; avoid on low-cardinality (booleans), tiny tables, or write-heavy rarely-read tables.
+    </div></details>
+  </div>
+
+  <h3 class="subsec">3B. Debugging / Predict-the-Output Snippets</h3>
+  <p style="font-size:14px;color:#456;">For each: answer in three beats – <strong>Compiles? → Output / exact exception → Mechanism.</strong></p>
+
+  <!-- DS1 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-25</span><span class="tag real">REAL</span><span class="cat">Boxing</span></div>
+    <p class="qtext">Integer cache. What prints?</p>
+<pre>Integer a = 127, b = 127, c = 128, d = 128;
+System.out.println(a == b);
+System.out.println(c == d);</pre>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>IntegerCache.java</code> • run <code>java IntegerCache.java</code> • from <code>KaratPhase1.java</code> (rank2)</div>
+<pre>public class IntegerCache {
+    public static void main(String[] args) {
+        Integer a = 127, b = 127, c = 128, d = 128;
+        System.out.println(a == b);
+        System.out.println(c == d);
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">true
+false</pre>
+      <div class="why"><strong>Why:</strong> Autoboxing caches Integer values −128..127. In-range values share one cached instance (<code class="inline">==</code> true); out-of-range allocate fresh objects (<code class="inline">==</code> false). Fix: <code class="inline">.equals()</code> or unbox to <code class="inline">int</code>. Same cache applies to Long/Short/Byte, Character 0..127, Boolean.</div>
+    </div></details>
+  </div>
+
+  <!-- DS2 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-26</span><span class="tag real">REAL</span><span class="cat">Strings</span></div>
+    <p class="qtext">String pool + constant folding. What prints?</p>
+<pre>String a = "hello", c = new String("hello");
+System.out.println(a == c);
+System.out.println(a == c.intern());
+String s1 = "a" + "b", s2 = "ab";
+String x = "a", s3 = x + "b";
+System.out.println(s1 == s2);
+System.out.println(s3 == s2);</pre>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">false
+true
+true
+false</pre>
+      <div class="why"><strong>Why:</strong> <code class="inline">new String</code> is a distinct heap object; <code class="inline">.intern()</code> returns the pooled instance. <code class="inline">"a"+"b"</code> is <strong>constant-folded</strong> to <code class="inline">"ab"</code> at compile time and interned; <code class="inline">x+"b"</code> is a runtime <code class="inline">StringBuilder</code> concat → a new object.</div>
+    </div></details>
+  </div>
+
+  <!-- DS3 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-27</span><span class="tag real">REAL</span><span class="cat">Collections</span></div>
+    <p class="qtext">Missing <code class="inline">hashCode()</code>. What does the last line print?</p>
+<pre>class AccountKey {
+    int id; AccountKey(int id){ this.id = id; }
+    public boolean equals(Object o){
+        return o instanceof AccountKey &amp;&amp; ((AccountKey)o).id == id;
+    }
+    // hashCode() NOT overridden
+}
+Map&lt;AccountKey,Integer&gt; m = new HashMap&lt;&gt;();
+m.put(new AccountKey(1), 100);
+System.out.println(m.get(new AccountKey(1)));</pre>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>MissingHashCode.java</code> • run <code>java MissingHashCode.java</code> • from <code>KaratPhase1.java</code> (rank3)</div>
+<pre>import java.util.*;
+
+public class MissingHashCode {
+    static class AccountKey {
+        int id; AccountKey(int id) { this.id = id; }
+        @Override public boolean equals(Object o) {
+            return o instanceof AccountKey a &amp;&amp; a.id == id;
+        }
+        // hashCode() not overridden
+    }
+    public static void main(String[] args) {
+        Map&lt;AccountKey, Integer&gt; m = new HashMap&lt;&gt;();
+        m.put(new AccountKey(1), 100);
+        System.out.println(m.get(new AccountKey(1)));
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">null</pre>
+      <div class="why"><strong>Why:</strong> <code class="inline">put</code> and <code class="inline">get</code> pick the bucket via <code class="inline">hashCode()</code>. Without an override, each <code class="inline">new AccountKey(1)</code> has a different identity hash → different bucket → miss. Fix: <code class="inline">public int hashCode(){ return Objects.hash(id); }</code>.</div>
+    </div></details>
+  </div>
+
+  <!-- DS4 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-28</span><span class="tag real">REAL</span><span class="cat">Collections</span></div>
+    <p class="qtext">Shared static list returned across calls. What prints?</p>
+<pre>static final List&lt;Integer&gt; LL = new ArrayList&lt;&gt;();
+static List&lt;Integer&gt; getValue(int a){ LL.add(a); return LL; }
+// ...
+System.out.println(getValue(10));
+System.out.println(getValue(11));
+System.out.println(getValue(12));</pre>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>SharedStaticList.java</code> • run <code>java SharedStaticList.java</code> • from <code>KaratPhase1.java</code> (rank8)</div>
+<pre>import java.util.*;
+
+public class SharedStaticList {
+    static final List&lt;Integer&gt; LL = new ArrayList&lt;&gt;();
+    static List&lt;Integer&gt; getValue(int a) { LL.add(a); return LL; }
+
+    public static void main(String[] args) {
+        System.out.println(getValue(10));
+        System.out.println(getValue(11));
+        System.out.println(getValue(12));
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">[10]
+[10, 11]
+[10, 11, 12]</pre>
+      <div class="why"><strong>Why:</strong> One static list is mutated and returned every call. <code class="inline">final</code> locks the reference, not the contents.</div>
+    </div></details>
+  </div>
+
+  <!-- DS5 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-29</span><span class="tag practice">PRACTICE</span><span class="cat">Collections</span></div>
+    <p class="qtext">Removing during an enhanced-for. What happens?</p>
+<pre>List&lt;Integer&gt; nums = new ArrayList&lt;&gt;(List.of(1,2,3,4));
+for (Integer n : nums)
+    if (n % 2 == 0) nums.remove(n);</pre>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>ConcurrentModification.java</code> • run <code>java ConcurrentModification.java</code> • from <code>KaratPhase1.java</code> (bonusB)</div>
+<pre>import java.util.*;
+
+public class ConcurrentModification {
+    public static void main(String[] args) {
+        List&lt;Integer&gt; nums = new ArrayList&lt;&gt;(List.of(1, 2, 3, 4));
+        try {
+            for (Integer n : nums)
+                if (n % 2 == 0) nums.remove(n);
+        } catch (ConcurrentModificationException e) {
+            System.out.println("threw " + e.getClass().getSimpleName());
+        }
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">throws ConcurrentModificationException</pre>
+      <div class="why"><strong>Why:</strong> the fail-fast iterator’s modCount no longer matches after a structural modification. Fix: <code class="inline">Iterator.remove()</code>, <code class="inline">removeIf(pred)</code>, or build a new list.</div>
+    </div></details>
+  </div>
+
+  <!-- DS6 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-30</span><span class="tag practice">PRACTICE</span><span class="cat">Collections</span></div>
+    <p class="qtext">What do these throw, if anything?</p>
+<pre>List.of(1, 2, 3).add(4);
+"a.b.c".split(".").length;</pre>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><code class="inline">List.of(...)</code> is <strong>immutable</strong> → <code class="inline">add</code> throws <code class="inline">UnsupportedOperationException</code>. <code class="inline">split(".")</code> → <code class="inline">.</code> is a regex metacharacter matching any char, and trailing empties are dropped → length <strong>0</strong>. Escape it: <code class="inline">split("\\.")</code> → 3. (Also: <code class="inline">Arrays.asList</code> is fixed-size – <code class="inline">set</code> works, <code class="inline">add/remove</code> don’t.)</div>
+    </div></details>
+  </div>
+
+  <!-- DS7 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-31</span><span class="tag real">REAL</span><span class="cat">Control flow</span></div>
+    <p class="qtext"><code class="inline">return</code> inside <code class="inline">finally</code>, and the finally snapshot. What do these return?</p>
+<pre>static int a(){ try { return 1; } finally { return 3; } }
+static int b(){ int x = 0; try { x = 1; return x; } finally { x = 2; } }</pre>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>FinallyReturn.java</code> • run <code>java FinallyReturn.java</code> • from <code>KaratPhase1.java</code> (bonusC)</div>
+<pre>public class FinallyReturn {
+    static int returnInFinally() {
+        try { return 1; }
+        finally { return 3; }
+    }
+    static int snapshotBeforeFinally() {
+        int x = 1;
+        try { return x; }
+        finally { x = 99; }
+    }
+    public static void main(String[] args) {
+        System.out.println("return in finally     -&gt; " + returnInFinally());
+        System.out.println("mutate x after return -&gt; " + snapshotBeforeFinally());
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">a() -&gt; 3
+b() -&gt; 1</pre>
+      <div class="why"><strong>Why:</strong> <code class="inline">finally</code> runs after the try’s return is evaluated and <strong>overrides</strong> it (and swallows exceptions) – never return/throw from finally. In <code class="inline">b()</code> the return value is <strong>snapshotted</strong> before finally runs, so mutating the local afterwards doesn’t change it.</div>
+    </div></details>
+  </div>
+
+  <!-- DS8 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-32</span><span class="tag real">REAL</span><span class="cat">Boxing</span></div>
+    <p class="qtext">Autoboxing NPE. What happens?</p>
+<pre>static Integer defaultMultiplier;   // null
+int r = 5 * defaultMultiplier;</pre>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">throws NullPointerException</pre>
+      <div class="why"><strong>Why:</strong> <code class="inline">5 * defaultMultiplier</code> must unbox the null <code class="inline">Integer</code> via <code class="inline">.intValue()</code> → NPE. Fix: initialise it, use a primitive, or null-guard.</div>
+    </div></details>
+  </div>
+
+  <!-- DS9 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-33</span><span class="tag real">REAL</span><span class="cat">Formatting</span></div>
+    <p class="qtext">What do these throw?</p>
+<pre>String.format("%s%s", "hi");
+String.format("Price: %d", "42");</pre>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why">First → <code class="inline">MissingFormatArgumentException</code> (two specifiers, one arg – varargs means the compiler can’t catch it). Second → <code class="inline">IllegalFormatConversionException</code> (<code class="inline">%d</code> needs an integral type; <code class="inline">%s</code> would have accepted the String).</div>
+    </div></details>
+  </div>
+
+  <!-- DS10 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-34</span><span class="tag practice">PRACTICE</span><span class="cat">Numeric</span></div>
+    <p class="qtext">Int overflow before widening, and BigDecimal from double. What prints?</p>
+<pre>long millis = 1000 * 60 * 60 * 24 * 30;
+System.out.println(millis);
+System.out.println(new BigDecimal(0.1).equals(new BigDecimal("0.1")));</pre>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">-1702967296
+false</pre>
+      <div class="why"><strong>Why:</strong> all operands are <code class="inline">int</code>, so the product overflows <em>before</em> the widening assignment to <code class="inline">long</code>. Force long: <code class="inline">1000L * ...</code>. And <code class="inline">new BigDecimal(0.1)</code> captures the IEEE-754 approximation exactly (0.1000000000000000055…), so it isn’t equal to <code class="inline">new BigDecimal("0.1")</code> – always use the <strong>String</strong> constructor for money.</div>
+    </div></details>
+  </div>
+
+  <!-- DS11 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-35</span><span class="tag real">REAL</span><span class="cat">Dispatch</span></div>
+    <p class="qtext">Pass-by-value: reassign vs mutate a parameter. What prints?</p>
+<pre>static class Node { String name; }
+static void reassign(Node n){ n = new Node(); n.name = "Karat"; }
+static void mutate(Node n){ n.name = "Karat"; }
+// ...
+Node a = new Node(); a.name = "Citi"; reassign(a);
+System.out.println(a.name);
+Node b = new Node(); b.name = "Citi"; mutate(b);
+System.out.println(b.name);</pre>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">Citi
+Karat</pre>
+      <div class="why"><strong>Why:</strong> Java is strictly <strong>pass-by-value</strong> – the parameter is a copy of the reference. Reassigning it doesn’t affect the caller; mutating the pointed-to object does.</div>
+    </div></details>
+  </div>
+
+  <!-- DS12 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-36</span><span class="tag practice">PRACTICE</span><span class="cat">Dispatch</span></div>
+    <p class="qtext">Static field/method hiding. What prints?</p>
+<pre>static class Base { static String tag = "base"; static String getTag(){ return tag; } }
+static class Sub extends Base { static String tag = "sub"; static String getTag(){ return tag; } }
+Base b = new Sub();
+System.out.println(b.tag);
+System.out.println(b.getTag());</pre>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>StaticHiding.java</code> • run <code>java StaticHiding.java</code> • illustrates RF-36 (static field/method hiding)</div>
+<pre>public class StaticHiding {
+    static class Base { static String tag = "base"; static String getTag() { return tag; } }
+    static class Sub extends Base { static String tag = "sub"; static String getTag() { return tag; } }
+
+    public static void main(String[] args) {
+        Base b = new Sub();
+        System.out.println(b.tag);
+        System.out.println(b.getTag());
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">base
+base</pre>
+      <div class="why"><strong>Why:</strong> static fields AND static methods are resolved by the <strong>declared</strong> type (<code class="inline">Base</code>), not the runtime type. Only overridden <em>instance</em> methods dispatch dynamically. Fields hide, statics hide.</div>
+    </div></details>
+  </div>
+
+  <!-- DS13 -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-37</span><span class="tag real">REAL</span><span class="cat">Threads</span></div>
+    <p class="qtext"><code class="inline">t.run()</code> vs <code class="inline">t.start()</code> – which thread runs the task?</p>
+<pre>Runnable task = () -&gt; System.out.println(Thread.currentThread().getName());
+Thread t = new Thread(task);
+t.run();
+new Thread(task).start();</pre>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">main
+Thread-1   (the second call)</pre>
+      <div class="why"><strong>Why:</strong> <code class="inline">t.run()</code> is an ordinary synchronous call on the current (main) thread – no new thread. <code class="inline">start()</code> spawns a real new thread. Calling <code class="inline">start()</code> twice throws <code class="inline">IllegalThreadStateException</code>.</div>
+    </div></details>
+  </div>
+
+  <!-- DS14 : compile -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-38</span><span class="tag real">REAL</span><span class="cat">Does it compile?</span></div>
+    <p class="qtext">Does this compile? If not, fix it.</p>
+<pre>interface PriceFormatter { String format(int price); }
+class Display {
+    PriceFormatter formatter;
+    Display(){ this.formatter = new PriceFormatter(); }
+}</pre>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>No.</strong> <code class="inline">PriceFormatter</code> is an interface – no constructor, can’t be <code class="inline">new</code>-ed.</div>
+      <strong>Fix:</strong> supply an implementation – a lambda (it’s a functional interface): <code class="inline">this.formatter = price -&gt; "$" + price;</code>, an anonymous class, a concrete <code class="inline">implements</code> class, or inject it (DI).
+    </div></details>
+  </div>
+
+  <!-- DS15 : compile -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-39</span><span class="tag real">REAL</span><span class="cat">Does it compile?</span></div>
+    <p class="qtext">Does this compile? If not, why and how do you fix it?</p>
+<pre>List&lt;Supplier&lt;Integer&gt;&gt; funcs = new ArrayList&lt;&gt;();
+for (int i = 0; i &lt; 3; i++) {
+    funcs.add(() -&gt; i);
+}</pre>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>No</strong> – “local variables referenced from a lambda must be final or effectively final”: <code class="inline">i++</code> reassigns <code class="inline">i</code>.</div>
+      <strong>Fix:</strong> copy to a fresh local inside the loop:
+<pre>for (int i = 0; i &lt; 3; i++) {
+    final int captured = i;
+    funcs.add(() -&gt; captured);
+}</pre>
+    </div></details>
+  </div>
+
+  <!-- DS16 : compile -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-40</span><span class="tag real">REAL</span><span class="cat">Does it compile?</span></div>
+    <p class="qtext">Does this compile?</p>
+<pre>System.out.println("the cat + "wearing the hat");</pre>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>No</strong> – the lexer reads <code class="inline">"the cat + "</code> as a complete literal, then hits the bare identifier <code class="inline">wearing</code> → syntax error.</div>
+      <strong>Fix:</strong> <code class="inline">System.out.println("the cat " + "wearing the hat");</code>
+    </div></details>
+  </div>
+
+  <!-- DS17 : compile -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-41</span><span class="tag practice">PRACTICE</span><span class="cat">Does it compile?</span></div>
+    <p class="qtext">Does this compile?</p>
+<pre>try {
+    new FileReader("data.txt").read();
+} catch (Exception e) {
+} catch (IOException e) {
+}</pre>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>No</strong> – “unreachable catch block”: <code class="inline">Exception</code> already covers <code class="inline">IOException</code>. Catch <strong>specific → general</strong>, or use multi-catch <code class="inline">catch (IOException | ParseException e)</code>.</div>
+    </div></details>
+  </div>
+
+  <!-- DS18 : concept -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-42</span><span class="tag real">REAL</span><span class="cat">Streams</span></div>
+    <p class="qtext">Rewrite this for-loop as a Java 8+ stream.</p>
+<pre>List&lt;Integer&gt; squares = new ArrayList&lt;&gt;();
+for (int i = 0; i &lt; 10; i++)
+    if (i % 2 == 0) squares.add(i * i);</pre>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>List&lt;Integer&gt; squares = IntStream.range(0, 10)
+    .filter(i -&gt; i % 2 == 0)
+    .mapToObj(i -&gt; i * i)
+    .toList();   // [0, 4, 16, 36, 64]</pre>
+    </div></details>
+  </div>
+
+  <!-- DS19 : concept -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-43</span><span class="tag real">REAL</span><span class="cat">Concurrency</span></div>
+    <p class="qtext">Two threads each call <code class="inline">inc()</code> 100,000 times. Final value? Fixes?</p>
+<pre>class Counter { int value = 0; void inc(){ value++; } }</pre>
+    <details class="run"><summary>Show code snippet</summary>
+<div class="runcap">Save as <code>CounterRace.java</code> • run <code>java CounterRace.java</code> • from <code>KaratPhase1.java</code> (rank6)</div>
+<pre>import java.util.concurrent.atomic.AtomicInteger;
+
+public class CounterRace {
+    static class Counter { int value = 0; void inc() { value++; } }
+
+    public static void main(String[] args) throws InterruptedException {
+        Counter c = new Counter();
+        AtomicInteger safe = new AtomicInteger();
+        Runnable job = () -&gt; { for (int i = 0; i &lt; 100_000; i++) { c.inc(); safe.incrementAndGet(); } };
+
+        Thread t1 = new Thread(job), t2 = new Thread(job);
+        t1.start(); t2.start();
+        t1.join();  t2.join();
+
+        System.out.println("expected : 200000");
+        System.out.println("racy     : " + c.value);
+        System.out.println("atomic   : " + safe.get());
+    }
+}</pre></details>
+    <details><summary>Show Answer</summary><div class="answer">
+      <pre class="out">expected : 200000
+racy     : 178965   (varies each run; typically &lt; 200000)
+atomic   : 200000</pre>
+      <div class="why"><strong>Non-deterministic, almost always &lt; 200,000.</strong> <code class="inline">value++</code> is read-modify-write (three bytecodes); interleaving loses updates.</div>
+      <strong>Fixes:</strong> <code class="inline">synchronized</code>, <code class="inline">AtomicInteger.incrementAndGet()</code>, or a <code class="inline">ReentrantLock</code>. <code class="inline">volatile</code> alone does <strong>not</strong> fix it (visibility, not atomicity).
+    </div></details>
+  </div>
+
+  <!-- DS20 : practice -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-44</span><span class="tag practice">PRACTICE</span><span class="cat">Boolean logic</span></div>
+    <p class="qtext">Is there an issue with this snippet? What does it return for <code class="inline">null</code>?</p>
+<pre>public static boolean intValue(Boolean value) {
+    if (!value.equals(Boolean.FALSE)) return true;
+    else return false;
+}</pre>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>Issue:</strong> if <code class="inline">value</code> is <code class="inline">null</code>, <code class="inline">value.equals(...)</code> throws <code class="inline">NullPointerException</code>. Also the logic is convoluted – anything that isn’t <code class="inline">FALSE</code> (including <code class="inline">null</code> conceptually) returns true.</div>
+      <strong>Fix:</strong> null-guard and simplify: <code class="inline">return Boolean.TRUE.equals(value);</code> (returns false for null, true only for TRUE).
+    </div></details>
+  </div>
+
+  <!-- DS21 : practice -->
+  <div class="q">
+    <div class="qhead"><span class="qid">RF-45</span><span class="tag practice">PRACTICE</span><span class="cat">String algorithm</span></div>
+    <p class="qtext">Given an array of strings and a reference string, return a new array where each string is <strong>reversed only if it is an anagram</strong> of the reference; otherwise leave it unchanged. Do not use built-in reverse.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>static String[] reverseAnagrams(String[] arr, String ref) {
+    int[] refCount = count(ref);
+    String[] out = new String[arr.length];
+    for (int i = 0; i &lt; arr.length; i++) {
+        out[i] = Arrays.equals(count(arr[i]), refCount)
+                 ? manualReverse(arr[i]) : arr[i];
+    }
+    return out;
+}
+static int[] count(String s){
+    int[] c = new int[26];
+    for (char ch : s.toCharArray()) c[ch - 'a']++;
+    return c;
+}
+static String manualReverse(String s){
+    char[] a = s.toCharArray();
+    for (int l = 0, r = a.length - 1; l &lt; r; l++, r--){
+        char t = a[l]; a[l] = a[r]; a[r] = t;
+    }
+    return new String(a);
+}</pre>
+      <div class="why"><strong>Idea:</strong> two strings are anagrams iff their character-frequency arrays match (O(n) per compare, no sorting needed). Reverse in place with two pointers.</div>
+    </div></details>
+  </div>
+
+  <!-- ============ SECTION 4 : LONG CODING ============ -->
+  <h2 class="section" id="long">4. Long Coding Questions &amp; Sub-parts</h2>
+  <p>These are 40–45 minute problems. The full problem statement is shown; click <strong>“Show Answer”</strong> on each sub-part to reveal the solution. Remember the golden rule: fix the production code, not the tests, and talk through your approach out loud.</p>
+
+  <!-- LC1 Stock Price Ladder -->
+  <div class="q">
+    <div class="qhead"><span class="qid">LC-1</span><span class="tag real">REAL</span><span class="cat">Citi Karat prep doc</span></div>
+    <p class="qtext">Stock Price Ladder</p>
+    <p>Work with <code class="inline">Stock</code>, <code class="inline">StockPrice</code>, <code class="inline">StockPriceList</code>, and <code class="inline">Portfolio</code>. Prices may be added <strong>out of timestamp order</strong>.</p>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 1 – Fix the constructor so the initial <code class="inline">StockPrice</code> is stored and <code class="inline">getMaxPrice()</code> returns 150.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>Bug:</strong> the constructor never adds the seed price to <code class="inline">priceList</code>.</div>
+<pre>StockPriceList(StockPrice sp) {
+    this.stock = sp.stock;
+    this.priceList.add(sp);      // FIX
+}</pre>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 2 – <code class="inline">getPriceChange()</code>: latest-timestamp price minus earliest-timestamp price.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why">Find earliest/latest <strong>by timestamp</strong> (not insertion order) with min/max comparators.</div>
+<pre>int getPriceChange() {
+    StockPrice earliest = priceList.stream()
+        .min(Comparator.comparingLong(p -&gt; p.timestamp)).get();
+    StockPrice latest = priceList.stream()
+        .max(Comparator.comparingLong(p -&gt; p.timestamp)).get();
+    return latest.price - earliest.price;
+}</pre>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 3 – Return the portfolio symbol with the highest price change.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>String getBiggestGainer() {
+    return holdings.entrySet().stream()
+        .max(Comparator.comparingInt(e -&gt; e.getValue().getPriceChange()))
+        .get().getKey();
+}</pre>
+      Reuses Part 2 across all holdings.
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 4 – <code class="inline">getMaxDrawdown()</code>: biggest drop from a peak to a strictly later trough.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>int getMaxDrawdown() {
+    List&lt;StockPrice&gt; sorted = priceList.stream()
+        .sorted(Comparator.comparingLong(p -&gt; p.timestamp)).toList();
+    int runningMax = Integer.MIN_VALUE, maxDD = 0;
+    for (StockPrice p : sorted) {
+        runningMax = Math.max(runningMax, p.price);
+        maxDD = Math.max(maxDD, runningMax - p.price);
+    }
+    return maxDD;
+}</pre>
+      <div class="why"><strong>Idea:</strong> chronological scan tracking a running max; the answer is the largest <code class="inline">runningMax - price</code>. For 100,150,90,200,120,60 → 200→60 = <strong>140</strong>.</div>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 5 – Discuss scaling to 10M entries at 1,000 calls/sec and thread safety.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <ul>
+        <li><strong>Don’t recompute</strong> min/max/drawdown by scanning 10M rows per call – maintain them incrementally as prices arrive (cached running max, min, latest/earliest).</li>
+        <li>Keep entries <strong>sorted by timestamp</strong> (e.g. a <code class="inline">TreeMap</code>) or an append-only log if inserts are mostly in order, so “latest/earliest” are O(1)/O(log n).</li>
+        <li><strong>Thread safety:</strong> guard mutations with a lock or use concurrent structures (<code class="inline">ConcurrentSkipListMap</code>, <code class="inline">AtomicInteger</code> for cached extremes); reads can be lock-free.</li>
+        <li>Partition/shard by symbol so hot symbols don’t contend; consider read replicas / caching for the 1,000 calls/sec read load.</li>
+      </ul>
+    </div></details>
+  </div>
+
+  <!-- LC2 Music Library -->
+  <div class="q">
+    <div class="qhead"><span class="qid">LC-2</span><span class="tag real">REAL</span><span class="cat">Candidate-recalled</span></div>
+    <p class="qtext">Music Streaming Analytics</p>
+    <p>Analytics over <code class="inline">Song</code> and <code class="inline">PlayEvent</code>. A play is <em>completed</em> when <code class="inline">listenedSeconds ≥ song.durationSeconds</code>.</p>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 1 – Fix <code class="inline">completionRate</code> so 2 of 4 completed plays returns 0.5, not 0.0.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>Root cause:</strong> integer division truncates. Cast to <code class="inline">double</code> before dividing.</div>
+<pre>double completionRate = totalPlays == 0
+    ? 0.0
+    : (double) completed / totalPlays;</pre>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 2 – Group duplicates where title &amp; artist match case-insensitively and duration is equal; keep the smallest <code class="inline">songId</code>; list the rest ascending; sort groups by kept id.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>List&lt;DedupResult&gt; findDuplicateGroups() {
+    Map&lt;String, List&lt;Song&gt;&gt; groups = new HashMap&lt;&gt;();
+    for (Song s : songs.values()) {
+        String key = s.title.toLowerCase() + "|"
+                   + s.artist.toLowerCase() + "|" + s.durationSeconds;
+        groups.computeIfAbsent(key, k -&gt; new ArrayList&lt;&gt;()).add(s);
+    }
+    List&lt;DedupResult&gt; results = new ArrayList&lt;&gt;();
+    for (List&lt;Song&gt; g : groups.values()) {
+        if (g.size() &lt;= 1) continue;
+        g.sort(Comparator.comparingInt(s -&gt; s.songId));
+        List&lt;Integer&gt; merged = new ArrayList&lt;&gt;();
+        for (int i = 1; i &lt; g.size(); i++) merged.add(g.get(i).songId);
+        results.add(new DedupResult(g.get(0).songId, merged));
+    }
+    results.sort(Comparator.comparingInt(r -&gt; r.songId));
+    return results;
+}</pre>
+      <div class="why"><strong>Key idea:</strong> normalize the grouping key with <code class="inline">toLowerCase()</code> so “Song A”/“song a”/“SONG A” collide; keep the min id, list the rest.</div>
+    </div></details>
+  </div>
+
+  <!-- LC3 Obstacle Course -->
+  <div class="q">
+    <div class="qhead"><span class="qid">LC-3</span><span class="tag real">REAL</span><span class="cat">Citi Karat workbook</span></div>
+    <p class="qtext">Obstacle Course Racing Statistics</p>
+    <p>A <code class="inline">Run</code> records one time per obstacle and is <em>complete</em> only after all N obstacles are recorded. Sample: runs 18, 17, 19 (complete) and 13 (incomplete).</p>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 1 – Fix <code class="inline">personalBest()</code> to exclude incomplete runs (expect 17, not 13).</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>int personalBest() {
+    return runs.stream()
+        .filter(r -&gt; r.complete)          // exclude incomplete
+        .mapToInt(Run::getRunTime)
+        .min()
+        .orElse(Integer.MAX_VALUE);
+}</pre>
+      <div class="why">The buggy version took <code class="inline">min</code> without filtering, letting the incomplete 13s win.</div>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 2 – <code class="inline">bestOfBests()</code>: per-obstacle min across all runs (including incomplete), summed (expect 15).</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>int bestOfBests() {
+    int total = 0;
+    for (int i = 0; i &lt; course.obstacleCount; i++) {
+        int min = Integer.MAX_VALUE;      // reset PER index
+        for (Run r : runs)
+            if (i &lt; r.obstacleTimes.size())
+                min = Math.min(min, r.obstacleTimes.get(i));
+        total += min;
+    }
+    return total;
+}</pre>
+      <div class="why"><strong>Watch out:</strong> reset the per-index minimum inside the outer loop, and guard <code class="inline">i &lt; size()</code> so incomplete runs don’t index out of bounds. Column minima 3,4,3,5 → 15.</div>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 3 – <code class="inline">chanceOfPersonalBest(inProgress)</code>: 10,000-trial Monte Carlo estimate of finishing at or under the personal best.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>double chanceOfPersonalBest(Run inProgress) {
+    final int TRIALS = 10_000, pb = personalBest();
+    final int done = inProgress.obstacleTimes.size();
+    final int base = inProgress.getRunTime();
+
+    // Precompute pool ONCE: observed times per remaining obstacle index
+    List&lt;int[]&gt; pool = new ArrayList&lt;&gt;();
+    for (int i = 0; i &lt; course.obstacleCount; i++) {
+        List&lt;Integer&gt; pi = new ArrayList&lt;&gt;();
+        for (Run r : runs)
+            if (i &lt; r.obstacleTimes.size()) pi.add(r.obstacleTimes.get(i));
+        int[] arr = new int[pi.size()];
+        for (int k = 0; k &lt; arr.length; k++) arr[k] = pi.get(k);
+        pool.add(arr);
+    }
+    var rand = ThreadLocalRandom.current();
+    int hits = 0;
+    for (int t = 0; t &lt; TRIALS; t++) {
+        int sim = base;
+        for (int i = done; i &lt; course.obstacleCount; i++) {
+            int[] a = pool.get(i);
+            sim += a[rand.nextInt(a.length)];
+        }
+        if (sim &lt;= pb) hits++;
+    }
+    return (double) hits / TRIALS;
+}</pre>
+      <div class="why"><strong>Optimization to mention:</strong> build the per-index pools <strong>once</strong> (not inside the trial loop) to avoid O(trials×runs) work.</div>
+    </div></details>
+  </div>
+
+  <!-- LC4 Gym Membership -->
+  <div class="q">
+    <div class="qhead"><span class="qid">LC-4</span><span class="tag real">REAL</span><span class="cat">Citi Karat workbook</span></div>
+    <p class="qtext">Gym Membership</p>
+    <p><code class="inline">MembershipStatus</code> is BRONZE, SILVER, GOLD (SILVER &amp; GOLD are paid). A <code class="inline">Workout</code> has start/end minutes-from-midnight.</p>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 1 – Fix paid counting and guard the empty gym (5 members, 3 paid → conversion 60.0; 6 members, 4 paid → 66.67).</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>Two bugs:</strong> the paid predicate counted only GOLD (must include SILVER), and division needs a zero-member guard.</div>
+<pre>int paid = 0;
+for (Member m : members)
+    if (m.membershipStatus == GOLD || m.membershipStatus == SILVER)
+        paid++;
+double conversionRate = members.isEmpty()
+    ? 0.0 : (paid / (double) members.size()) * 100.0;</pre>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 2 – Implement <code class="inline">addWorkout(memberId, workout)</code> (ignore unknown members) and <code class="inline">getAverageWorkoutDurations()</code> as a map.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>Map&lt;Integer, List&lt;Workout&gt;&gt; byMember = new HashMap&lt;&gt;();
+
+void addWorkout(int id, Workout w) {
+    if (members.stream().anyMatch(m -&gt; m.memberId == id))
+        byMember.computeIfAbsent(id, k -&gt; new ArrayList&lt;&gt;()).add(w);
+    // unknown member -&gt; ignored
+}
+Map&lt;Integer, Double&gt; getAverageWorkoutDurations() {
+    Map&lt;Integer, Double&gt; avg = new HashMap&lt;&gt;();
+    for (var e : byMember.entrySet()) {
+        double total = 0;
+        for (Workout w : e.getValue()) total += w.getDuration();
+        avg.put(e.getKey(), total / e.getValue().size());
+    }
+    return avg;
+}</pre>
+      <div class="why"><code class="inline">getDuration() = endTime - startTime</code>. Unknown members never enter the map, so they’re absent from results.</div>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 3 – <code class="inline">getDuePayments()</code>: BRONZE first 1 free then $10/hr; SILVER first 3 free then $8/hr; GOLD first 5 free then $6/hr. Workouts ordered by ID; each duration rounded UP to the nearest hour.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>double getDueByStatus(int id, int freeLimit, int rate) {
+    List&lt;Workout&gt; ws = byMember.getOrDefault(id, List.of());
+    if (ws.size() &lt;= freeLimit) return 0.0;
+    ws = new ArrayList&lt;&gt;(ws);
+    ws.sort(Comparator.comparingInt(Workout::getId));   // order by ID
+    int hours = 0;
+    for (int i = freeLimit; i &lt; ws.size(); i++) {
+        int mins = ws.get(i).getDuration();
+        hours += (mins + 59) / 60;                       // round UP
+    }
+    return hours * rate;
+}</pre>
+      <div class="why"><strong>Edge cases:</strong> member with ≤ freeLimit workouts pays 0; round-up via <code class="inline">(mins + 59) / 60</code>. Dispatch BRONZE/SILVER/GOLD to <code class="inline">(1,10)/(3,8)/(5,6)</code>.</div>
+    </div></details>
+  </div>
+
+  <!-- LC5 Highway Toll Log -->
+  <div class="q">
+    <div class="qhead"><span class="qid">LC-5</span><span class="tag real">REAL</span><span class="cat">Citi Karat workbook</span></div>
+    <p class="qtext">Highway Toll Log</p>
+    <p>A log line is <code class="inline">timestamp plate location+direction boothType</code>, e.g. <code class="inline">90750.191 JOX304 250E ENTRY</code>. A <strong>journey</strong> = ENTRY, zero or more MAINROAD, then EXIT. Booths every 10 km.</p>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 1 – Fix the <code class="inline">LogEntry.toString()</code> / parser bug, and name the parser’s failure modes.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>Bug:</strong> <code class="inline">toString()</code> used <code class="inline">%f</code> against the raw <code class="inline">timestamp</code> String – use <code class="inline">getTimestamp()</code> (a double) instead.</div>
+      <strong>Parser failure modes:</strong> too few tokens → <code class="inline">ArrayIndexOutOfBoundsException</code>; non-numeric timestamp/location → <code class="inline">NumberFormatException</code>; a direction char other than E/W → <code class="inline">IllegalArgumentException</code>. (Also mentioned in the workbook: using <code class="inline">float</code> for currency loses precision – use <code class="inline">BigDecimal</code>.)
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 2 – <code class="inline">countJourneys()</code>: complete journeys across all plates, ignoring orphan EXITs (expect 3 on the sample).</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>int countJourneys() {
+    Map&lt;String, String&gt; state = new HashMap&lt;&gt;();
+    int journeys = 0;
+    for (LogEntry e : entries) {
+        String prev = state.get(e.getLicensePlate());
+        switch (e.getBoothType()) {
+            case "ENTRY":    state.put(e.getLicensePlate(), "ENTRY"); break;
+            case "MAINROAD":
+                if ("ENTRY".equals(prev) || "MAINROAD".equals(prev))
+                    state.put(e.getLicensePlate(), "MAINROAD");
+                break;
+            case "EXIT":
+                if ("ENTRY".equals(prev) || "MAINROAD".equals(prev)) {
+                    journeys++;
+                    state.remove(e.getLicensePlate());   // reset!
+                }
+                break;
+        }
+    }
+    return journeys;
+}</pre>
+      <div class="why"><strong>Per-plate state machine:</strong> only an EXIT that follows ENTRY/MAINROAD counts; then reset that plate so a later ENTRY starts a fresh journey. (A naive “count every EXIT” would over-count orphan exits.)</div>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 3 – Add per-plate counts, average journey duration, and a streaming <code class="inline">Consumer&lt;LogEntry&gt;</code>. (Follow-up in some rounds: <code class="inline">catchSpeeders()</code>.)</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>// per-plate counts: same state machine, counts.merge(plate, 1, Integer::sum)
+// average duration: record entryTs on ENTRY, on EXIT add (exitTs - entryTs), divide by completed
+double averageJourneyDuration() {
+    Map&lt;String,String&gt; state = new HashMap&lt;&gt;();
+    Map&lt;String,Double&gt; entryTs = new HashMap&lt;&gt;();
+    double sum = 0; int n = 0;
+    for (LogEntry e : entries) {
+        String prev = state.get(e.getLicensePlate());
+        switch (e.getBoothType()) {
+            case "ENTRY":
+                state.put(e.getLicensePlate(), "ENTRY");
+                entryTs.put(e.getLicensePlate(), e.getTimestamp()); break;
+            case "MAINROAD":
+                if ("ENTRY".equals(prev) || "MAINROAD".equals(prev))
+                    state.put(e.getLicensePlate(), "MAINROAD"); break;
+            case "EXIT":
+                if ("ENTRY".equals(prev) || "MAINROAD".equals(prev)) {
+                    sum += e.getTimestamp() - entryTs.get(e.getLicensePlate());
+                    n++; state.remove(e.getLicensePlate());
+                }
+        }
+    }
+    return n == 0 ? 0.0 : sum / n;
+}</pre>
+      <strong>catchSpeeders</strong> (follow-up): per journey, compute each 10 km segment speed <code class="inline">(distance*3600)/timeDiff</code>; ticket if any segment ≥ 130 km/h, or two segments ≥ 120 km/h; only once per journey; reset on ENTRY.
+    </div></details>
+  </div>
+
+  <!-- LC6 Stock Collection + Tradebook -->
+  <div class="q">
+    <div class="qhead"><span class="qid">LC-6</span><span class="tag real">REAL</span><span class="cat">Citi Karat workbook</span></div>
+    <p class="qtext">Stock Collection &amp; Tradebook</p>
+    <p><code class="inline">Stock</code>, <code class="inline">PriceRecord</code>, <code class="inline">StockCollection</code>. Prices may be out of date order.</p>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 1 – The StockCollection test fails on an empty collection. Fix <code class="inline">getMaxPrice/getMinPrice/getAvgPrice</code> to return −1 / −1 / −1.0 instead of throwing.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>Bug:</strong> <code class="inline">.getAsInt()</code> throws <code class="inline">NoSuchElementException</code> and average divides by zero on an empty list.</div>
+<pre>int getMaxPrice(){
+    return priceRecords.stream().mapToInt(r -&gt; r.price).max().orElse(-1);
+}
+int getMinPrice(){
+    return priceRecords.stream().mapToInt(r -&gt; r.price).min().orElse(-1);
+}
+double getAvgPrice(){
+    return priceRecords.stream().mapToInt(r -&gt; r.price).average().orElse(-1.0);
+}</pre>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 2 – <code class="inline">getBiggestChange()</code>: largest change between two <strong>consecutive-by-date</strong> records, returned as <code class="inline">[change, earlierDate, laterDate]</code> (e.g. <code class="inline">[20, "2023-06-25", "2023-06-29"]</code>).</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>public Object[] getBiggestChange() {
+    if (priceRecords.size() &lt; 2) return null;
+    List&lt;PriceRecord&gt; sorted = priceRecords.stream()
+        .sorted(Comparator.comparing(r -&gt; r.date)).toList();  // ISO dates sort lexically
+    int best = 0; String from = "", to = "";
+    for (int i = 0; i &lt; sorted.size() - 1; i++) {
+        int change = sorted.get(i + 1).price - sorted.get(i).price;
+        if (Math.abs(change) &gt; Math.abs(best)) {
+            best = change;
+            from = sorted.get(i).date; to = sorted.get(i + 1).date;
+        }
+    }
+    return new Object[]{ best, from, to };
+}</pre>
+      <div class="why"><strong>Keys:</strong> sort by date first (YYYY-MM-DD sorts correctly as strings); compare adjacent pairs by <code class="inline">Math.abs</code> so the biggest <em>magnitude</em> change (positive or negative) wins; return <code class="inline">null</code> for &lt; 2 records.</div>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 3 – Add <code class="inline">Tradebook.getTotal(stockCollections)</code>: total value of all holdings at each stock’s <strong>latest</strong> date (buy adds, sell subtracts quantity).</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>int getTotal(List&lt;StockCollection&gt; collections) {
+    Map&lt;String,Integer&gt; qty = new HashMap&lt;&gt;();
+    for (Transaction t : transactions) {
+        int delta = t.transactionType.equals("buy") ? t.quantity : -t.quantity;
+        qty.merge(t.stock.name, delta, Integer::sum);
+    }
+    Map&lt;String,Integer&gt; latestPrice = new HashMap&lt;&gt;();
+    for (StockCollection sc : collections)
+        sc.priceRecords.stream()
+          .max(Comparator.comparing(p -&gt; p.date))
+          .ifPresent(p -&gt; latestPrice.put(sc.stock.name, p.price));
+    int total = 0;
+    for (var e : qty.entrySet())
+        if (latestPrice.containsKey(e.getKey()))
+            total += latestPrice.get(e.getKey()) * e.getValue();
+    return total;
+}</pre>
+      <div class="why"><strong>Idea:</strong> net each stock’s quantity from buys/sells, look up each stock’s latest-date price, and sum <code class="inline">quantity × latestPrice</code>.</div>
+    </div></details>
+  </div>
+
+  <!-- LC7 Payment / AccountManager -->
+  <div class="q">
+    <div class="qhead"><span class="qid">LC-7</span><span class="tag real">REAL</span><span class="cat">Citi Karat workbook</span></div>
+    <p class="qtext">Payment Transaction Monitoring (AccountManager)</p>
+    <p><code class="inline">CREDIT</code> increases balance, <code class="inline">DEBIT</code> decreases it. Transactions carry a timestamp.</p>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 1 – Fix the failing <code class="inline">getBalance()</code> bug.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why">Ensure every transaction for the account is applied with the correct sign – add on CREDIT, subtract on DEBIT:</div>
+<pre>double getBalance(int accountId) {
+    double bal = 0;
+    for (Transaction t : transactions)
+        if (t.accountId == accountId)
+            bal += (t.type == CREDIT) ? t.amount : -t.amount;
+    return bal;
+}</pre>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 2 – <code class="inline">getAverageTransactionAmountByAccount()</code>: average amount per account, using <strong>absolute values</strong>; accounts with no transactions excluded.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>Map&lt;Integer,Double&gt; getAverageTransactionAmountByAccount() {
+    Map&lt;Integer,Double&gt; sum = new HashMap&lt;&gt;();
+    Map&lt;Integer,Integer&gt; cnt = new HashMap&lt;&gt;();
+    for (Transaction t : transactions) {
+        sum.merge(t.accountId, Math.abs(t.amount), Double::sum);
+        cnt.merge(t.accountId, 1, Integer::sum);
+    }
+    Map&lt;Integer,Double&gt; res = new HashMap&lt;&gt;();
+    for (int id : sum.keySet()) res.put(id, sum.get(id) / cnt.get(id));
+    return res;   // accounts with 0 tx never appear
+}</pre>
+      <div class="why">So [10,10,10] averages the same as debits [-10,-10,-10] → 10.0.</div>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 3 – <code class="inline">getTransactionFees()</code>: first 3 tx per account FREE; from the 4th (in <strong>chronological order</strong>), CREDIT = $1, DEBIT = $2.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>Map&lt;Integer,Double&gt; getTransactionFees() {
+    List&lt;Transaction&gt; sorted = new ArrayList&lt;&gt;(transactions);
+    sorted.sort(Comparator.comparingLong(t -&gt; t.timestampSec));  // chronological
+    Map&lt;Integer,Double&gt; fees = new HashMap&lt;&gt;();
+    Map&lt;Integer,Integer&gt; count = new HashMap&lt;&gt;();
+    for (Transaction t : sorted) {
+        int c = count.merge(t.accountId, 1, Integer::sum);
+        if (c &gt; 3) {
+            double fee = (t.type == CREDIT) ? 1.0 : 2.0;
+            fees.merge(t.accountId, fee, Double::sum);
+        }
+    }
+    return fees;
+}</pre>
+      <div class="why"><strong>Critical:</strong> sort by timestamp <em>before</em> counting, since the 4th-onward rule is chronological, and input order isn’t guaranteed.</div>
+    </div></details>
+  </div>
+
+  <!-- LC8 Food Delivery -->
+  <div class="q">
+    <div class="qhead"><span class="qid">LC-8</span><span class="tag real">REAL</span><span class="cat">Citi Karat workbook</span></div>
+    <p class="qtext">Food Delivery Platform</p>
+    <p>Orders move PLACED → PREPARING → OUT_FOR_DELIVERY → DELIVERED (or CANCELED).</p>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 1 – Fix <code class="inline">getOrderStatistics()</code>: total, active (PLACED/PREPARING/OUT_FOR_DELIVERY), closed (DELIVERED/CANCELED).</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>Bug:</strong> an <code class="inline">else</code> lumped everything non-active into “closed”, or the closed count was mis-scoped. Count each bucket explicitly:</div>
+<pre>int active = 0, closed = 0;
+for (Order o : orders) {
+    if (o.status == PLACED || o.status == PREPARING
+                           || o.status == OUT_FOR_DELIVERY) active++;
+    else if (o.status == DELIVERED || o.status == CANCELED) closed++;
+}
+return new OrderStats(orders.size(), active, closed);</pre>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 2 – <code class="inline">getRevenuePerRestaurant()</code>: map restaurantId → total revenue, counting <strong>only DELIVERED</strong> orders.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>Map&lt;Integer,Double&gt; getRevenuePerRestaurant() {
+    Map&lt;Integer,Double&gt; rev = new HashMap&lt;&gt;();
+    for (Order o : orders)
+        if (o.status == DELIVERED)
+            rev.merge(o.restaurantId, o.orderValue, Double::sum);
+    return rev;
+}</pre>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 3 – <code class="inline">getAverageDeliveryDistancePerCustomer()</code> (DELIVERED only; skip customers with none) and <code class="inline">getHighlyActiveCustomers()</code> (sorted list of customers with ≥ 3 orders, any status).</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>Map&lt;Integer,Double&gt; getAverageDeliveryDistancePerCustomer() {
+    Map&lt;Integer,Double&gt; sum = new HashMap&lt;&gt;();
+    Map&lt;Integer,Integer&gt; cnt = new HashMap&lt;&gt;();
+    for (Order o : orders) if (o.status == DELIVERED) {
+        sum.merge(o.customerId, o.distanceKm, Double::sum);
+        cnt.merge(o.customerId, 1, Integer::sum);
+    }
+    Map&lt;Integer,Double&gt; avg = new HashMap&lt;&gt;();
+    for (int c : sum.keySet()) avg.put(c, sum.get(c) / cnt.get(c));
+    return avg;
+}
+List&lt;Integer&gt; getHighlyActiveCustomers() {
+    Map&lt;Integer,Integer&gt; total = new HashMap&lt;&gt;();
+    for (Order o : orders) total.merge(o.customerId, 1, Integer::sum);
+    return total.entrySet().stream()
+        .filter(e -&gt; e.getValue() &gt;= 3)
+        .map(Map.Entry::getKey).sorted().toList();
+}</pre>
+    </div></details>
+  </div>
+
+  <!-- PRACTICE LONG -->
+  <h3 class="subsec">Additional Practice – Long Coding</h3>
+
+  <!-- LC-P1 Library -->
+  <div class="q">
+    <div class="qhead"><span class="qid">LC-P1</span><span class="tag practice">PRACTICE</span><span class="cat">OOP + statistics</span></div>
+    <p class="qtext">Library Availability (same bug-fix + stats + analytics style as the real ones)</p>
+    <p>A <code class="inline">Book</code> has an id, title and <code class="inline">AvailabilityStatus</code> (AVAILABLE, BORROWED, RESERVED). <code class="inline">Library</code> adds books, updates availability, and reports statistics.</p>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 1 – The test expects 4 total, 3 <strong>unavailable</strong>, 75% unavailable-rate, but it fails. Fix <code class="inline">getLibraryStatistics()</code>.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+      <div class="why"><strong>Bug:</strong> it counted books that <code class="inline">== AVAILABLE</code> as “unavailable”. Invert the condition – unavailable = BORROWED or RESERVED (i.e. NOT available).</div>
+<pre>int unavailable = 0;
+for (Book b : books)
+    if (b.availabilityStatus != AvailabilityStatus.AVAILABLE) unavailable++;
+double rate = books.isEmpty() ? 0.0
+            : (unavailable / (double) books.size()) * 100.0;</pre>
+      3 of 4 (Borrowed, Reserved, Borrowed) → 75.0.
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 2 – Add <code class="inline">checkout(id, member)</code> / <code class="inline">returnBook(id)</code> and <code class="inline">booksByMember(member)</code>.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>void checkout(int id, String member) {
+    for (Book b : books) if (b.bookId == id) {
+        if (b.availabilityStatus != AvailabilityStatus.AVAILABLE)
+            throw new IllegalStateException("Not available");
+        b.availabilityStatus = AvailabilityStatus.BORROWED;
+        b.borrower = member; return;
+    }
+    throw new NoSuchElementException("No such book");
+}
+List&lt;String&gt; booksByMember(String member) {
+    return books.stream()
+        .filter(b -&gt; member.equals(b.borrower))
+        .map(b -&gt; b.title).sorted().toList();
+}</pre>
+      <div class="why"><strong>Edge cases:</strong> reject checkout of a non-available book; unknown id throws; add a <code class="inline">borrower</code> field cleared on return.</div>
+    </div></details>
+  </div>
+
+  <!-- LC-P2 Order sliding window / employee streams style -->
+  <div class="q">
+    <div class="qhead"><span class="qid">LC-P2</span><span class="tag practice">PRACTICE</span><span class="cat">Streams analytics</span></div>
+    <p class="qtext">Employee Department Analytics (Stream API – a very common Citi follow-up style)</p>
+    <p>An <code class="inline">Employee</code> has name, department, salary, and a list of projects.</p>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 1 – Names of Engineering employees earning &gt; 100,000 who work on “Project Phoenix”, sorted alphabetically.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>List&lt;String&gt; result = employees.stream()
+    .filter(e -&gt; e.department.equals("Engineering"))
+    .filter(e -&gt; e.salary &gt; 100_000)
+    .filter(e -&gt; e.projects.contains("Project Phoenix"))
+    .map(e -&gt; e.name)
+    .sorted()
+    .toList();</pre>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 2 – Build a <code class="inline">Map&lt;Department, Average Salary&gt;</code>.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>Map&lt;String, Double&gt; avgByDept = employees.stream()
+    .collect(Collectors.groupingBy(
+        e -&gt; e.department,
+        Collectors.averagingDouble(e -&gt; e.salary)));</pre>
+    </div></details>
+
+    <p class="qtext" style="margin-top:14px;">Sub-part 3 – Names of employees whose <strong>department’s average salary</strong> exceeds 100,000.</p>
+    <details><summary>Show Answer</summary><div class="answer">
+<pre>Map&lt;String, Double&gt; avgByDept = employees.stream()
+    .collect(Collectors.groupingBy(e -&gt; e.department,
+             Collectors.averagingDouble(e -&gt; e.salary)));
+
+List&lt;String&gt; names = employees.stream()
+    .filter(e -&gt; avgByDept.get(e.department) &gt; 100_000)
+    .map(e -&gt; e.name)
+    .toList();</pre>
+      <div class="why"><strong>Idea:</strong> compute the per-department average once, then filter employees by their department’s average – avoids recomputing inside the filter.</div>
+    </div></details>
+  </div>
+
+  <footer>
+    Prepared for Citi Karat assessment preparation • Java question bank • Rapid Fire (concepts + debugging snippets) + Long Coding.<br>
+    <strong>REAL</strong> = extracted from your source material &nbsp;|&nbsp; <strong>PRACTICE</strong> = added for extra coverage. Good luck! 💪
+  </footer>
+
+</div>
+
+
+</body></html>
